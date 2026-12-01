@@ -214,8 +214,8 @@ export default async function HomePage() {
                       <Image
                         src={brand.image}
                         alt={brand.name || "OVETA partner"}
-                        width={150}
-                        height={58}
+                        width={180}
+                        height={88}
                         className="max-h-12 w-auto object-contain grayscale transition hover:grayscale-0"
                         unoptimized
                       />
